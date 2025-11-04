@@ -1,0 +1,16 @@
+{
+  "name": "product-api-110420251712",
+  "version": "1.0.0",
+  "description": "",
+  "main": "populate-data.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.922.0",
+    "@aws-sdk/lib-dynamodb": "^3.922.0"
+  }
+}
